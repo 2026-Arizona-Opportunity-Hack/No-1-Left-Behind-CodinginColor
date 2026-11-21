@@ -120,12 +120,6 @@ We aim for **WCAG 2.2 AA** and check pages with axe and Lighthouse. Everything w
 
 <br>
 
-## Documentation
-
-CIC's brief, the product spec and the build plan are in [`docs/`](docs/).
-
-<br>
-
 ## Team
 
 **No 1 Left Behind**, built at the [Opportunity Hack ASU Fall Hackathon 2026](https://www.ohack.dev/hack/fall-2026) for [Coding in Color](https://www.ohack.dev/project/d09466fadf1b11f18e63deadc507a848).
